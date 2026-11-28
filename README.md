@@ -1,5 +1,16 @@
-<h1 align="center">Tejas Yadav</h1>
+ <!-- Minimal Gradient Header -->
+<p align="center">
+  <img width="100%"
+       src="https://capsule-render.vercel.app/api?type=waving&color=0:0E1218,100:163344&height=100&section=header&text=Tejas%20Yadav&fontSize=36&fontColor=61DAFB&fontAlignY=55"
+       alt="Tejas Yadav" />
+</p>
 
+<p align="center">
+  <img width="500"
+       src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&duration=3500&pause=800&color=61DAFB&background=0E1218&center=true&vCenter=true&width=500&lines=👋+Hi%2C+I'm+Tejas+Yadav;Full+Stack+Developer;AI+%26+ML+Engineer;Cloud+Developer;Let's+Build+Great+Things!"
+       alt="Tejas Yadav — Full Stack Developer, AI and ML Engineer, Cloud Developer" />
+</p>
+     
 <p align="center">
   Full-stack developer · Applied AI · Cloud engineering
 </p>
@@ -53,4 +64,4 @@ I build web applications with React and Python. I’m especially interested in h
 
 ---
 
-<sub>Tejas Yadav · he/him</sub>
+<p>Tejas Yadav · he/him</p>
