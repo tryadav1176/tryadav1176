@@ -55,13 +55,40 @@ I build web applications with React and Python. I’m especially interested in h
 - **Deployment** — taking a React and FastAPI application from a local build to a hosted demo.
 - **Collaboration** — interested in explainable AI, practical LLM security, and dashboards that help people explore their data.
 
-## GitHub activity
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=tryadav1176&show_icons=true&theme=radical&hide_border=true" />
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=tryadav1176&theme=radical&hide_border=true" />
-</p>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=tryadav1176&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tryadav1176&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p><p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=tryadav1176&theme=tokyonight&hide_border=true" />
+</p><p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tryadav1176&theme=tokyo-night&hide_border=true" />
+</p>---
+
+🧪 Proof of Work
+
+Real projects. Practical engineering. Measurable implementation.
+
+Project| Engineering Proof
+CenrAI| Processed a 231K+ recipe dataset, implemented a Random Forest + XGBoost + MLP ensemble architecture, and integrated explainable recommendations using SHAP.
+Wayfare| Built and deployed an interactive travel itinerary scheduler with drag-and-drop planning.
+Blessing Wall| Implemented serverless request handling with AWS Lambda, API Gateway and DynamoDB.
+Real Estate Lead Intelligence| Built an ETL pipeline with data validation, cleaning, lead scoring and database storage. Achieved 11 passing automated tests.
+CivicResolve| Implemented AI-powered duplicate complaint detection, Gemini integration and geospatial assignment logic using the Haversine algorithm.
+
+Development Evidence
+
+- Data Engineering: ETL, validation, transformation and database integration.
+- Backend Engineering: REST APIs, authentication, asynchronous processing and scalable architecture.
+- Applied AI: Ensemble learning, vector similarity, explainability and LLM integration.
+- Cloud Engineering: Serverless architecture and application deployment.
+- Testing: Automated test cases and validation of application workflows.
 
 ---
+
+<p align="center">
+  <i>Building practical solutions, one commit at a time.</i> 🚀
+</p>
 
 <p>Tejas Yadav · he/him</p>
