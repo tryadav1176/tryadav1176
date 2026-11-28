@@ -47,14 +47,12 @@ I build web applications with React and Python. I’m especially interested in h
 ## GitHub activity
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=tryadav1176&show_icons=true&hide_border=true&bg_color=0F172A&title_color=5EEAD4&icon_color=5EEAD4&text_color=E2E8F0" alt="Tejas Yadav's GitHub stats">
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=tryadav1176&hide_border=true&background=0F172A&ring=5EEAD4&fire=5EEAD4&currStreakLabel=5EEAD4&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="Tejas Yadav's contribution streak">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=tryadav1176&show_icons=true&theme=radical&hide_border=true" />
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=tryadav1176&theme=radical&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="100%"
-       src="https://github-readme-activity-graph.vercel.app/graph?username=tryadav1176&amp;theme=react-dark&amp;hide_border=true"
-       alt="Tejas Yadav's GitHub contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tryadav1176&theme=react-dark&hide_border=true" />
 </p>
 
 ---
