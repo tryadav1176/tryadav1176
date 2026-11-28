@@ -49,9 +49,6 @@ I build web applications with React and Python. I’m especially interested in h
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=tryadav1176&show_icons=true&theme=radical&hide_border=true" />
   <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=tryadav1176&theme=radical&hide_border=true" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=tryadav1176&theme=react-dark&hide_border=true" />
 </p>
 
