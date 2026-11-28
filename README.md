@@ -52,7 +52,7 @@ I build web applications with React and Python. I’m especially interested in h
 </p>
 
 <p align="center">
-  <img width="97%" src="https://github-readme-activity-graph.vercel.app/graph?username=tryadav1176&bg_color=0f172a&color=cbd5e1&line=5eead4&point=ffffff&area=true&area_color=0f766e&hide_border=true&custom_title=Contribution%20activity" alt="Graph of Tejas Yadav's recent GitHub contributions">
+  <img width="97%" src="https://ghchart.rshah.org/0f766e/tryadav1176" alt="Tejas Yadav's GitHub contribution calendar">
 </p>
 
 ---
