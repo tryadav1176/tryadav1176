@@ -1,21 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 266" role="img" aria-labelledby="title desc">
-<title id="title">Tejas Yadav’s toolkit</title><desc id="desc">Frontend: React and TypeScript. Backend and APIs: Python and FastAPI. Data and storage: PostgreSQL and pandas. Serverless: AWS Lambda.</desc>
-<defs><linearGradient id="glow"><stop stop-color="#93c5fd" stop-opacity="0"/><stop offset="1" stop-color="#2588ed"/></linearGradient></defs>
-<style>text{font-family:system-ui,sans-serif}.label{font-size:19px;fill:#43536b}.tool{font-size:18px;fill:#101b30;font-weight:600}.scan{animation:sweep 6s ease-in-out infinite}@keyframes sweep{0%,12%{transform:translateX(0);opacity:0}20%{opacity:1}78%{opacity:1}90%,100%{transform:translateX(776px);opacity:0}}@media(prefers-reduced-motion:reduce){.scan{display:none}}</style>
-<rect width="920" height="266" rx="18" fill="#ffffff"/><rect x="1" y="1" width="918" height="264" rx="17" fill="none" stroke="#dce5ef"/>
-<path d="M34 33H886" stroke="#e0edfb" stroke-width="2"/><rect class="scan" x="34" y="32" width="76" height="2" fill="url(#glow)"/>
-<text x="34" y="77" class="label">Frontend</text>
-<circle cx="300" cy="71" r="5" fill="#099cbe"/><text x="317" y="77" class="tool">React</text>
-<circle cx="592" cy="71" r="5" fill="#3178c6"/><text x="609" y="77" class="tool">TypeScript</text>
-<path d="M34 97H886" stroke="#e8edf3"/>
-<text x="34" y="129" class="label">Backend &amp; APIs</text>
-<circle cx="300" cy="123" r="5" fill="#c99511"/><text x="317" y="129" class="tool">Python</text>
-<circle cx="592" cy="123" r="5" fill="#008b79"/><text x="609" y="129" class="tool">FastAPI</text>
-<path d="M34 149H886" stroke="#e8edf3"/>
-<text x="34" y="181" class="label">Data &amp; storage</text>
-<circle cx="300" cy="175" r="5" fill="#417aa6"/><text x="317" y="181" class="tool">PostgreSQL</text>
-<circle cx="592" cy="175" r="5" fill="#8861ba"/><text x="609" y="181" class="tool">pandas</text>
-<path d="M34 201H886" stroke="#e8edf3"/>
-<text x="34" y="233" class="label">Serverless</text>
-<circle cx="300" cy="227" r="5" fill="#d87516"/><text x="317" y="233" class="tool">AWS Lambda</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 308" role="img" aria-labelledby="title desc">
+<title id="title">Technical toolkit</title><desc id="desc">Seven tools grouped by area. Frontend, backend and APIs, and data and storage each have two tools. Serverless has one.</desc>
+<defs>
+  <linearGradient id="frame" x2="1" y2="1"><stop stop-color="#dceafa"/><stop offset=".34" stop-color="#f8fbff"/><stop offset=".6" stop-color="#e9f7f0"/><stop offset=".83" stop-color="#eee8fa"/><stop offset="1" stop-color="#e0f1f8"/></linearGradient>
+</defs>
+<style>
+text{font-family:system-ui,sans-serif;fill:#142036}.heading{font-size:29px;font-weight:750}.sub{font-size:15px;fill:#526378}.area{font-weight:650;font-size:17px}.tools{font-size:14px;fill:#506277}.num{font-size:15px;font-weight:650}.bar{transform-box:fill-box;transform-origin:left center;animation:fill 9s ease-in-out infinite;animation-delay:var(--delay,0s)}@keyframes fill{0%,5%{transform:scaleX(0)}23%,94%{transform:scaleX(1)}100%{transform:scaleX(0)}}@media(prefers-reduced-motion:reduce){.bar{animation:none}}
+</style>
+<rect x="1" y="1" width="918" height="306" rx="21" fill="url(#frame)" stroke="#dce5ed"/>
+<rect x="24" y="21" width="872" height="266" rx="17" fill="#fff" stroke="#e3e9ef"/>
+<text x="49" y="63" class="heading">Technical toolkit</text>
+<text x="50" y="89" class="sub">7 tools grouped by area</text>
+<circle cx="54" cy="125" r="5" fill="#448bc1"/>
+<text x="69" y="130" class="area">Frontend</text>
+<text x="245" y="130" class="tools">React · TypeScript</text>
+<text x="483" y="130" class="num" text-anchor="end">2 tools</text>
+<rect x="506" y="120" width="352" height="10" rx="5" fill="#edf2f7"/>
+<rect class="bar" style="--delay:0.00s" x="506" y="120" width="352" height="10" rx="5" fill="#448bc1"/>
+<circle cx="54" cy="168" r="5" fill="#148775"/>
+<text x="69" y="173" class="area">Backend &amp; APIs</text>
+<text x="245" y="173" class="tools">Python · FastAPI</text>
+<text x="483" y="173" class="num" text-anchor="end">2 tools</text>
+<rect x="506" y="163" width="352" height="10" rx="5" fill="#edf2f7"/>
+<rect class="bar" style="--delay:0.15s" x="506" y="163" width="352" height="10" rx="5" fill="#148775"/>
+<circle cx="54" cy="211" r="5" fill="#8562b3"/>
+<text x="69" y="216" class="area">Data &amp; storage</text>
+<text x="245" y="216" class="tools">PostgreSQL · pandas</text>
+<text x="483" y="216" class="num" text-anchor="end">2 tools</text>
+<rect x="506" y="206" width="352" height="10" rx="5" fill="#edf2f7"/>
+<rect class="bar" style="--delay:0.30s" x="506" y="206" width="352" height="10" rx="5" fill="#8562b3"/>
+<circle cx="54" cy="254" r="5" fill="#c97836"/>
+<text x="69" y="259" class="area">Serverless</text>
+<text x="245" y="259" class="tools">AWS Lambda</text>
+<text x="483" y="259" class="num" text-anchor="end">1 tool</text>
+<rect x="506" y="249" width="352" height="10" rx="5" fill="#edf2f7"/>
+<rect class="bar" style="--delay:0.45s" x="506" y="249" width="176" height="10" rx="5" fill="#c97836"/>
 </svg>
