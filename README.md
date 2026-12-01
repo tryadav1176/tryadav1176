@@ -75,14 +75,6 @@
 </picture>
 </p>
 
-<p align="center">
-  <img
-    src="./assets/technical-toolkit.svg"
-    width="100%"
-    alt="Technical toolkit: React, TypeScript, Python, FastAPI, PostgreSQL, pandas, and AWS Lambda"
-  />
-</p>
-
 <h2>Consistency signal</h2>
 
 <p align="center">
