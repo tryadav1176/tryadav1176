@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 266" role="img" aria-labelledby="title desc">
+<title id="title">Tejas Yadav’s toolkit</title><desc id="desc">Frontend: React and TypeScript. Backend and APIs: Python and FastAPI. Data and storage: PostgreSQL and pandas. Serverless: AWS Lambda.</desc>
+<defs><linearGradient id="glow"><stop stop-color="#19a58c" stop-opacity="0"/><stop offset="1" stop-color="#64ffdc"/></linearGradient></defs>
+<style>text{font-family:system-ui,sans-serif}.label{font-size:19px;fill:#c3d1cf}.tool{font-size:18px;fill:#edf8f5;font-weight:600}.scan{animation:sweep 6s ease-in-out infinite}@keyframes sweep{0%,12%{transform:translateX(0);opacity:0}20%{opacity:1}78%{opacity:1}90%,100%{transform:translateX(776px);opacity:0}}@media(prefers-reduced-motion:reduce){.scan{display:none}}</style>
+<rect width="920" height="266" rx="18" fill="#050909"/><rect x="1" y="1" width="918" height="264" rx="17" fill="none" stroke="#20433e"/>
+<path d="M34 33H886" stroke="#25433f" stroke-width="2"/><rect class="scan" x="34" y="32" width="76" height="2" fill="url(#glow)"/>
+<text x="34" y="77" class="label">Frontend</text>
+<circle cx="300" cy="71" r="5" fill="#61dafb"/><text x="317" y="77" class="tool">React</text>
+<circle cx="592" cy="71" r="5" fill="#72acff"/><text x="609" y="77" class="tool">TypeScript</text>
+<path d="M34 97H886" stroke="#1c3330"/>
+<text x="34" y="129" class="label">Backend &amp; APIs</text>
+<circle cx="300" cy="123" r="5" fill="#ffd463"/><text x="317" y="129" class="tool">Python</text>
+<circle cx="592" cy="123" r="5" fill="#50dfc4"/><text x="609" y="129" class="tool">FastAPI</text>
+<path d="M34 149H886" stroke="#1c3330"/>
+<text x="34" y="181" class="label">Data &amp; storage</text>
+<circle cx="300" cy="175" r="5" fill="#96c9ff"/><text x="317" y="181" class="tool">PostgreSQL</text>
+<circle cx="592" cy="175" r="5" fill="#c4a8ff"/><text x="609" y="181" class="tool">pandas</text>
+<path d="M34 201H886" stroke="#1c3330"/>
+<text x="34" y="233" class="label">Serverless</text>
+<circle cx="300" cy="227" r="5" fill="#ffba68"/><text x="317" y="233" class="tool">AWS Lambda</text>
+</svg>
