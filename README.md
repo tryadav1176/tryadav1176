@@ -70,7 +70,7 @@
 
 <p align="center">
   <img
-    src="./assets/technical-toolkit.svg"
+    src="assets/technical-toolkit.svg"
     width="100%"
     alt="Tejas Yadav’s technical toolkit. Animated bars show two frontend tools (React and TypeScript), two backend tools (Python and FastAPI), two data tools (PostgreSQL and pandas), and one serverless tool (AWS Lambda)."
   />
