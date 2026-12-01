@@ -25,12 +25,8 @@
   </tr>
 </table>
 
-<h2>Proof at a glance</h2>
 
-<p align="center">
-<a href="https://github.com/tryadav1176?tab=repositories"><img src="https://img.shields.io/github/stars/tryadav1176?style=flat-square&label=Stars&labelColor=18212B&color=5EEAD4" alt="GitHub stars" /></a>
-<a href="https://github.com/tryadav1176?tab=followers"><img src="https://img.shields.io/github/followers/tryadav1176?style=flat-square&label=Followers&labelColor=18212B&color=60A5FA" alt="GitHub followers" /></a>
-</p>
+<h2>Proof at a glance</h2>
 
 <p align="center">
 <picture>
@@ -38,6 +34,7 @@
   <img src="https://www.gitskins.com/api/section/stats?username=tryadav1176&theme=github-dark&avatar=https%3A%2F%2Fgithub.com%2Ftryadav1176.png&v=recruiter-stats-1&mode=dark" width="100%" alt="Tejas Yadav GitHub proof metrics" />
 </picture>
 </p>
+
 
 <h2>Selected work</h2>
 
@@ -66,6 +63,7 @@
 </tr>
 </table>
 
+
 <h2>Technical toolkit</h2>
 
 <p align="center">
@@ -75,6 +73,7 @@
     alt="Tejas Yadav’s technical toolkit. Animated bars show two frontend tools (React and TypeScript), two backend tools (Python and FastAPI), two data tools (PostgreSQL and pandas), and one serverless tool (AWS Lambda)."
   />
 </p>
+
 
 <h2>Consistency signal</h2>
 
