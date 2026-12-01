@@ -69,10 +69,11 @@
 <h2>Technical toolkit</h2>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=tryadav1176&theme=github-dark&avatar=https%3A%2F%2Fgithub.com%2Ftryadav1176.png&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=tryadav1176&theme=github-dark&avatar=https%3A%2F%2Fgithub.com%2Ftryadav1176.png&v=recruiter-stack-1&mode=dark" width="100%" alt="Tejas Yadav technology stack" />
-</picture>
+  <img
+    src="./assets/technical-toolkit.svg"
+    width="100%"
+    alt="Tejas Yadav’s toolkit: React and TypeScript for frontend, Python and FastAPI for APIs, PostgreSQL and pandas for data, and AWS Lambda for serverless."
+  />
 </p>
 
 <h2>Consistency signal</h2>
