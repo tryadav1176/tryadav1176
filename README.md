@@ -72,7 +72,7 @@
   <img
     src="./assets/technical-toolkit.svg"
     width="100%"
-    alt="Tejas Yadav’s toolkit: React and TypeScript for frontend, Python and FastAPI for APIs, PostgreSQL and pandas for data, and AWS Lambda for serverless."
+    alt="Tejas Yadav’s technical toolkit. Animated bars show two frontend tools (React and TypeScript), two backend tools (Python and FastAPI), two data tools (PostgreSQL and pandas), and one serverless tool (AWS Lambda)."
   />
 </p>
 
