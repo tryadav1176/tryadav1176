@@ -9,7 +9,10 @@
 <p>I'm interested in how software explains its decisions.</p>
 <p><strong>● Preparing CleanDataAI for a hosted release</strong></p>
 <p><sub>Building with React, Python and FastAPI</sub></p>
-<p><a href="https://github.com/tryadav1176">GitHub</a> &nbsp;·&nbsp; <a href="https://tejasyadav1176-portfolio.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/tejasyadav1512">LinkedIn</a></p>
+<p><a href="https://github.com/tryadav1176"><img src="https://img.shields.io/badge/GitHub-11101f?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub"></a><br />
+ <a href="https://www.linkedin.com/in/tejasyadav1512"><img src="https://img.shields.io/badge/LinkedIn-11101f?style=for-the-badge&amp;logo=linkedin&amp;logoColor=9d7cff" alt="LinkedIn"></a><br />
+ <a href="https://tejasyadav1176-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-11101f?style=for-the-badge&amp;logo=vercel&amp;logoColor=9d7cff" alt="Portfolio"></a><br />
+</p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://github.com/tryadav1176.png" width="180" alt="Tejas Yadav GitHub avatar" />
