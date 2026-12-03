@@ -8,10 +8,11 @@
 <h2>Full-stack developer · Applied AI · Cloud engineering</h2>
 <p>I'm interested in how software explains its decisions.</p>
 <p><strong>● Preparing CleanDataAI for a hosted release</strong></p>
-<p><sub>Building with React, Python and FastAPI</sub></p>
-<p><a href="https://github.com/tryadav1176"><img src="https://img.shields.io/badge/GitHub-11101f?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub"></a><br />
- <a href="https://www.linkedin.com/in/tejasyadav1512"><img src="https://img.shields.io/badge/LinkedIn-11101f?style=for-the-badge&amp;logo=linkedin&amp;logoColor=9d7cff" alt="LinkedIn"></a><br />
- <a href="https://tejasyadav1176-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-11101f?style=for-the-badge&amp;logo=vercel&amp;logoColor=9d7cff" alt="Portfolio"></a><br />
+<p><sub>Building with React, Python, FastAPI and PostgreSQL</sub></p>
+<p align="left">
+  <a href="https://github.com/tryadav1176"><img src="https://img.shields.io/badge/GitHub-11101f?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/tejasyadav1512"><img src="https://img.shields.io/badge/LinkedIn-11101f?style=for-the-badge&amp;logo=linkedin&amp;logoColor=9d7cff" alt="LinkedIn"></a>
+  <a href="https://tejasyadav1176-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-11101f?style=for-the-badge&amp;logo=vercel&amp;logoColor=9d7cff" alt="Portfolio"></a>
 </p>
 </td>
 <td width="36%" valign="middle" align="center">
@@ -51,7 +52,7 @@
 </p>
 
 
-<h2>Selected work</h2>
+<h2>Selected Work</h2>
 
 <table width="100%">
 <tr>
@@ -90,7 +91,7 @@
 </div>
 
 
-<h2>Technology stack</h2>
+<h2>Technology Stack</h2>
 
 <table>
 <tr><td valign="top" width="20%"><strong>Languages</strong></td><td><img src="https://skillicons.dev/icons?i=python,ts,js,html,css&amp;theme=dark" alt="Python, TypeScript, JavaScript, HTML and CSS"></td></tr>
@@ -102,11 +103,15 @@
 </table>
 
 
-<h2>GitHub stats</h2>
+<h2>GitHub Stats</h2>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=tryadav1176&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github&amp;title_color=A855F7&amp;icon_color=FF2E97&amp;text_color=c9d1d9&amp;bg_color=0D1117" alt="tryadav1176's GitHub stats" width="48%" />
-  <img src="https://streak-stats.demolab.com?user=tryadav1176&amp;theme=dark&amp;hide_border=true&amp;background=0D1117&amp;ring=A855F7&amp;fire=FF2E97&amp;currStreakNum=c9d1d9&amp;currStreakLabel=A855F7&amp;sideNums=c9d1d9&amp;sideLabels=c9d1d9&amp;dates=8b949e&amp;stroke=30363d" alt="tryadav1176's GitHub contribution streak" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=tryadav1176&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github&amp;title_color=A855F7&amp;icon_color=FF2E97&amp;text_color=c9d1d9&amp;bg_color=0D1117" alt="tryadav1176's GitHub stats" height="180" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tryadav1176&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=8&amp;title_color=A855F7&amp;text_color=c9d1d9&amp;bg_color=0D1117" alt="tryadav1176's top languages" height="200" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=tryadav1176&amp;hide_border=true&amp;background=0D1117&amp;ring=B026FF&amp;fire=FF2E97&amp;currStreakNum=00E5FF&amp;currStreakLabel=A855F7&amp;sideNums=c9d1d9&amp;sideLabels=A855F7&amp;dates=8b949e" alt="tryadav1176's GitHub contribution streak" width="97%" />
 </p>
 
 <h2>Consistency signal</h2>
