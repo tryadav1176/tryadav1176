@@ -1,9 +1,21 @@
 <div align="center">
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=tryadav1176&amp;theme=zen&amp;avatar=https%3A%2F%2Fgithub.com%2Ftryadav1176.png"
-       alt="Tejas Yadav's GitHub profile banner" />
-</p>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · tryadav1176</sub></p>
+<h1>Tejas Yadav</h1>
+<h2>Full-stack developer · Applied AI · Cloud engineering</h2>
+<p>I'm interested in how software explains its decisions.</p>
+<p><strong>● Preparing CleanDataAI for a hosted release</strong></p>
+<p><sub>Building with React, Python and FastAPI</sub></p>
+<p><a href="https://github.com/tryadav1176">GitHub</a> &nbsp;·&nbsp; <a href="https://tejasyadav1176-portfolio.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/tejasyadav1512">LinkedIn</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://github.com/tryadav1176.png" width="180" alt="Tejas Yadav GitHub avatar" />
+</td>
+</tr>
+</table>
 
 
 <h2>Developer at a glance</h2>
@@ -63,17 +75,36 @@
 </tr>
 </table>
 
+<h2>More on GitHub</h2>
 
-<h2>Technical toolkit</h2>
+<div align="left">
+<ul>
+  <li><strong><a href="[https://github.com/tryadav1176/CleanDataAI-AP](https://github.com/tryadav1176/CleanDataAI-API)">CleanDataAI API</a></strong>: Profiles a CSV, tries cleaning operations, and returns the cleaned file with a report of accepted and rejected changes. <img src="https://img.shields.io/github/stars/tryadav1176/CleanDataAI-API?style=flat-square&amp;logo=github&amp;label=%E2%AD%90" alt="CleanDataAI API stars" /></li>
+  <li><strong><a href="https://github.com/tryadav1176/CenrAI-RS">CenrAI</a></strong>: Recommends recipes from ingredients and dietary preferences, with ingredient-match and nutrition details. <img src="https://img.shields.io/github/stars/tryadav1176/CenrAI-RS?style=flat-square&amp;logo=github&amp;label=%E2%AD%90" alt="CenrAI stars" /></li>
+  <li><strong><a href="https://github.com/tryadav1176/wayfare-travel-scheduler">Wayfare</a></strong>: A visual itinerary board where travelers rearrange activities with drag and drop. <img src="https://img.shields.io/github/stars/tryadav1176/wayfare-travel-scheduler?style=flat-square&amp;logo=github&amp;label=%E2%AD%90" alt="Wayfare stars" /></li>
+  <li><strong><a href="https://github.com/CSSEZNIKGIT-123/seznik-tracking">Seznik Tracking</a></strong>: A customer order-tracking page for the Seznik website, rebuilt from a static version as a Next.js app with the same design and behavior. <a href="https://track.seznik.in">Live site</a>. <img src="https://img.shields.io/github/stars/CSSEZNIKGIT-123/seznik-tracking?style=flat-square&amp;logo=github&amp;label=%E2%AD%90" alt="Seznik Tracking stars" /></li>
+</ul>
+</div>
+
+
+<h2>Technology stack</h2>
+
+<table>
+<tr><td valign="top" width="20%"><strong>Languages</strong></td><td><img src="https://skillicons.dev/icons?i=python,ts,js,html,css&amp;theme=dark" alt="Python, TypeScript, JavaScript, HTML and CSS"></td></tr>
+<tr><td valign="top"><strong>Frontend</strong></td><td><img src="https://skillicons.dev/icons?i=react,nextjs&amp;theme=dark" alt="React and Next.js"></td></tr>
+<tr><td valign="top"><strong>Backend</strong></td><td><img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" alt="FastAPI"></td></tr>
+<tr><td valign="top"><strong>Databases</strong></td><td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&amp;theme=dark" alt="PostgreSQL, MySQL and MongoDB"></td></tr>
+<tr><td valign="top"><strong>Cloud</strong></td><td><img src="https://skillicons.dev/icons?i=aws&amp;theme=dark" alt="AWS Lambda, API Gateway and DynamoDB"></td></tr>
+<tr><td valign="top"><strong>Tools</strong></td><td><img src="https://skillicons.dev/icons?i=git,github,vercel&amp;theme=dark" alt="Git, GitHub and Vercel"></td></tr>
+</table>
+
+
+<h2>GitHub stats</h2>
 
 <p align="center">
-  <img
-    src="assets/technical-toolkit.svg"
-    width="100%"
-    alt="Tejas Yadav’s technical toolkit. Animated bars show two frontend tools (React and TypeScript), two backend tools (Python and FastAPI), two data tools (PostgreSQL and pandas), and one serverless tool (AWS Lambda)."
-  />
+  <img src="https://github-stats-extended.vercel.app/api?username=tryadav1176&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github&amp;title_color=A855F7&amp;icon_color=FF2E97&amp;text_color=c9d1d9&amp;bg_color=0D1117" alt="tryadav1176's GitHub stats" width="48%" />
+  <img src="https://streak-stats.demolab.com?user=tryadav1176&amp;theme=dark&amp;hide_border=true&amp;background=0D1117&amp;ring=A855F7&amp;fire=FF2E97&amp;currStreakNum=c9d1d9&amp;currStreakLabel=A855F7&amp;sideNums=c9d1d9&amp;sideLabels=c9d1d9&amp;dates=8b949e&amp;stroke=30363d" alt="tryadav1176's GitHub contribution streak" width="48%" />
 </p>
-
 
 <h2>Consistency signal</h2>
 
@@ -84,21 +115,27 @@
 </picture>
 </p>
 
-<hr />
 
 <div align="center">
-  <h2>Let’s build something together</h2>
-  <p>
-    I’m open to collaborating on tools that clean messy data, explain recommendations,<br />
-    and help people explore their data through interactive dashboards.
-  </p>
-  <p>
-    <a href="mailto:tryadav0812@gmail.com"><img src="https://img.shields.io/badge/Email_me-115E59?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Tejas" /></a>
-    <a href="https://www.linkedin.com/in/tejasyadav1512"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-    <a href="https://tejasyadav1176-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-172B35?style=for-the-badge&amp;logo=vercel&amp;logoColor=5EEAD4" alt="Explore my portfolio" /></a>
-    <a href="https://github.com/tryadav1176"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Visit my GitHub profile" /></a>
-  </p>
+<table width="100%">
+  <tr>
+    <td width="58%" valign="middle">
+      <h2>Let’s talk about the next build</h2>
+      <p>Open to thoughtful teams, ambitious products, and useful engineering work.</p>
+    </td>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/tryadav1176"><img src="https://img.shields.io/badge/GitHub-11101f?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub"></a><br />
+      <a href="https://www.linkedin.com/in/tejasyadav1512"><img src="https://img.shields.io/badge/LinkedIn-11101f?style=for-the-badge&amp;logo=linkedin&amp;logoColor=9d7cff" alt="LinkedIn"></a><br />
+      <a href="https://tejasyadav1176-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-11101f?style=for-the-badge&amp;logo=vercel&amp;logoColor=9d7cff" alt="Portfolio"></a><br />
+      <a href="mailto:tryadav0812@gmail.com"><img src="https://img.shields.io/badge/Email-11101f?style=for-the-badge&amp;logo=gmail&amp;logoColor=9d7cff" alt="Email"></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <p>Tejas Yadav</p>
+    </td>
+  </tr>
+</table>
 </div>
 
-<p align="center"><sub>Tejas Yadav · he/him</sub></p>
-
+</div>
